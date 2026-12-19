@@ -1,0 +1,41 @@
+{
+  "textures": {"steel": "pocket_inspect:block/clothes_rack_steel", "fittings": "pocket_inspect:item/handcuffs_steel", "particle": "#steel"},
+  "elements": [
+    {
+      "from": [13.8, 0, 0.35],
+      "to": [15.2, 0.64, 15.65],
+      "faces": {
+        "north": {"texture": "#steel", "uv": [2, 2, 14, 14]},
+        "south": {"texture": "#steel", "uv": [2, 2, 14, 14]},
+        "east": {"texture": "#steel", "uv": [4, 2, 12, 14], "rotation": 90},
+        "west": {"texture": "#steel", "uv": [4, 2, 12, 14], "rotation": 90},
+        "up": {"texture": "#steel", "uv": [4, 2, 12, 14]},
+        "down": {"texture": "#steel", "uv": [4, 2, 12, 14]}
+      }
+    },
+    {
+      "from": [13.8, 0.62, 7.02],
+      "to": [15.2, 1.1, 8.98],
+      "faces": {
+        "north": {"texture": "#steel", "uv": [2, 2, 14, 14]},
+        "south": {"texture": "#steel", "uv": [2, 2, 14, 14]},
+        "east": {"texture": "#steel", "uv": [2, 2, 14, 14]},
+        "west": {"texture": "#steel", "uv": [2, 2, 14, 14]},
+        "up": {"texture": "#steel", "uv": [2, 2, 14, 14]},
+        "down": {"texture": "#steel", "uv": [2, 2, 14, 14]}
+      }
+    },
+    {
+      "from": [13.91, 0.81, 7.41],
+      "to": [15.09, 16, 8.59],
+      "faces": {
+        "north": {"texture": "#steel", "uv": [4, 2, 12, 14]},
+        "south": {"texture": "#steel", "uv": [4, 2, 12, 14]},
+        "east": {"texture": "#steel", "uv": [4, 2, 12, 14]},
+        "west": {"texture": "#steel", "uv": [4, 2, 12, 14]},
+        "up": {"texture": "#steel", "uv": [2, 2, 14, 14]},
+        "down": {"texture": "#steel", "uv": [2, 2, 14, 14]}
+      }
+    }
+  ]
+}

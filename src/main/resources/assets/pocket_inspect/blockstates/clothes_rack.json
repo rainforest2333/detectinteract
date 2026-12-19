@@ -1,0 +1,526 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "axis": "x",
+        "half": "upper",
+        "tall": "true",
+        "start_connected": "false",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_00"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "upper",
+        "tall": "true",
+        "start_connected": "false",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_00",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "upper",
+        "tall": "true",
+        "start_connected": "false",
+        "end_connected": "true"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_01"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "upper",
+        "tall": "true",
+        "start_connected": "false",
+        "end_connected": "true"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_01",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "upper",
+        "tall": "true",
+        "start_connected": "true",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_10"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "upper",
+        "tall": "true",
+        "start_connected": "true",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_10",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "upper",
+        "tall": "true",
+        "start_connected": "true",
+        "end_connected": "true"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_11"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "upper",
+        "tall": "true",
+        "start_connected": "true",
+        "end_connected": "true"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_11",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "upper",
+        "tall": "true",
+        "start_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_start"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "upper",
+        "tall": "true",
+        "start_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_start",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "upper",
+        "tall": "true",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_end"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "upper",
+        "tall": "true",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_end",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "upper",
+        "tall": "true",
+        "cuff_slots": "1|3|5|7"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_cuffs_left"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "upper",
+        "tall": "true",
+        "cuff_slots": "1|3|5|7"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_cuffs_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "upper",
+        "tall": "true",
+        "cuff_slots": "2|3|6|7"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_cuffs"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "upper",
+        "tall": "true",
+        "cuff_slots": "2|3|6|7"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_cuffs",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "upper",
+        "tall": "true",
+        "cuff_slots": "4|5|6|7"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_cuffs_right"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "upper",
+        "tall": "true",
+        "cuff_slots": "4|5|6|7"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_cuffs_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "tall": "false",
+        "start_connected": "false",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_00"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "tall": "false",
+        "start_connected": "false",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_00",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "tall": "false",
+        "start_connected": "false",
+        "end_connected": "true"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_01"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "tall": "false",
+        "start_connected": "false",
+        "end_connected": "true"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_01",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "tall": "false",
+        "start_connected": "true",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_10"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "tall": "false",
+        "start_connected": "true",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_10",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "tall": "false",
+        "start_connected": "true",
+        "end_connected": "true"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_11"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "tall": "false",
+        "start_connected": "true",
+        "end_connected": "true"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_rails_11",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "tall": "false",
+        "start_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_start"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "tall": "false",
+        "start_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_start",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "tall": "false",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_end"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "tall": "false",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_end",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "tall": "false",
+        "cuff_slots": "1|3|5|7"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_cuffs_left"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "tall": "false",
+        "cuff_slots": "1|3|5|7"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_cuffs_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "tall": "false",
+        "cuff_slots": "2|3|6|7"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_cuffs"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "tall": "false",
+        "cuff_slots": "2|3|6|7"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_cuffs",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "tall": "false",
+        "cuff_slots": "4|5|6|7"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_cuffs_right"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "tall": "false",
+        "cuff_slots": "4|5|6|7"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_cuffs_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "tall": "true",
+        "start_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_base_start"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "tall": "true",
+        "start_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_base_start",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "tall": "false",
+        "start_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_foot_start"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "tall": "false",
+        "start_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_foot_start",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "tall": "true",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_base_end"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "tall": "true",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_base_end",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "half": "lower",
+        "tall": "false",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_foot_end"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "half": "lower",
+        "tall": "false",
+        "end_connected": "false"
+      },
+      "apply": {
+        "model": "pocket_inspect:block/clothes_rack_foot_end",
+        "y": 90
+      }
+    }
+  ]
+}

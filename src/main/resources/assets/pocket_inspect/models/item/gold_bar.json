@@ -1,0 +1,20 @@
+{
+  "gui_light": "side",
+  "textures": {
+    "particle": "pocket_inspect:item/gold_bar",
+    "gold": "pocket_inspect:item/gold_bar"
+  },
+  "display": {
+    "gui": {"rotation": [35, 30, 0], "translation": [0, 0, 0], "scale": [1.08, 1.08, 1.08]},
+    "ground": {"rotation": [0, 0, 0], "translation": [0, 2, 0], "scale": [0.5, 0.5, 0.5]},
+    "fixed": {"rotation": [55, 0, 0], "translation": [0, 0, 0], "scale": [0.92, 0.92, 0.92]},
+    "thirdperson_righthand": {"rotation": [18, 0, 0], "translation": [0, 0, 0], "scale": [0.46, 0.46, 0.46]},
+    "thirdperson_lefthand": {"rotation": [18, 0, 0], "translation": [0, 0, 0], "scale": [0.46, 0.46, 0.46]},
+    "firstperson_righthand": {"rotation": [14, 0, 0], "translation": [0, 0, 0], "scale": [0.65, 0.65, 0.65]},
+    "firstperson_lefthand": {"rotation": [14, 0, 0], "translation": [0, 0, 0], "scale": [0.65, 0.65, 0.65]}
+  },
+  "elements": [
+    {"name": "Ingot base", "from": [2.176, 6.25, 4.16], "to": [13.824, 8.202, 11.84], "faces": {"north": {"uv": [0, 0, 16, 16], "texture": "#gold"}, "east": {"uv": [0, 0, 16, 16], "texture": "#gold"}, "south": {"uv": [0, 0, 16, 16], "texture": "#gold"}, "west": {"uv": [0, 0, 16, 16], "texture": "#gold"}, "up": {"uv": [0, 0, 16, 16], "texture": "#gold"}, "down": {"uv": [0, 0, 16, 16], "texture": "#gold"}}},
+    {"name": "Ingot crown", "from": [2.912, 8.202, 4.864], "to": [13.088, 10.602, 11.136], "faces": {"north": {"uv": [0, 0, 16, 16], "texture": "#gold"}, "east": {"uv": [0, 0, 16, 16], "texture": "#gold"}, "south": {"uv": [0, 0, 16, 16], "texture": "#gold"}, "west": {"uv": [0, 0, 16, 16], "texture": "#gold"}, "up": {"uv": [0, 0, 16, 16], "texture": "#gold"}, "down": {"uv": [0, 0, 16, 16], "texture": "#gold"}}}
+  ]
+}

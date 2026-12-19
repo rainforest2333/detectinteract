@@ -1,0 +1,11 @@
+{
+  "parent": "pocket_inspect:item/serving_tray_base",
+  "overrides": [
+    {"predicate": {"pocket_inspect:tray_fill": 0.16666666666666666}, "model": "pocket_inspect:item/serving_tray_1"},
+    {"predicate": {"pocket_inspect:tray_fill": 0.3333333333333333}, "model": "pocket_inspect:item/serving_tray_2"},
+    {"predicate": {"pocket_inspect:tray_fill": 0.5}, "model": "pocket_inspect:item/serving_tray_3"},
+    {"predicate": {"pocket_inspect:tray_fill": 0.6666666666666666}, "model": "pocket_inspect:item/serving_tray_4"},
+    {"predicate": {"pocket_inspect:tray_fill": 0.8333333333333334}, "model": "pocket_inspect:item/serving_tray_5"},
+    {"predicate": {"pocket_inspect:tray_fill": 1.0}, "model": "pocket_inspect:item/serving_tray_6"}
+  ]
+}

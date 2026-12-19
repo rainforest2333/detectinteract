@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "cn.blockforge.generated.pocketinspect.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityRendererMixin", "FloorPlanMouseMixin", "FloorPlanKeyboardMixin", "ComputerKeyboardMixin",
+    "TrayPlayerModelMixin", "TrayHeldItemFeatureMixin", "TrayInteractionMixin", "TrayFirstPersonMixin",
+    "CreativeCategoriesMixin", "HandledScreenLayoutAccessor"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

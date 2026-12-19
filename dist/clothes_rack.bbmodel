@@ -1,0 +1,7012 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "手铐架",
+  "model_identifier": "clothes_rack",
+  "resolution": {
+    "width": 32,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "起端底座 01",
+      "uuid": "d136d3b3-f8a0-5c13-a385-5a891776b657",
+      "type": "cube",
+      "from": [
+        0.8,
+        0,
+        0.35
+      ],
+      "to": [
+        2.2,
+        0.64,
+        15.65
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 90
+        },
+        "west": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 90
+        },
+        "up": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "起端底座 02",
+      "uuid": "08ad81fb-8eec-53e4-98fd-a14c8dbd1aed",
+      "type": "cube",
+      "from": [
+        0.8,
+        0.62,
+        7.02
+      ],
+      "to": [
+        2.2,
+        1.1,
+        8.98
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "起端底座 03",
+      "uuid": "d8984f23-d9e2-5c29-b18e-90557e1d9304",
+      "type": "cube",
+      "from": [
+        0.91,
+        0.81,
+        7.41
+      ],
+      "to": [
+        2.09,
+        16,
+        8.59
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "末端底座 01",
+      "uuid": "cbf99b93-cab5-5552-aa86-9faf74e2447e",
+      "type": "cube",
+      "from": [
+        13.8,
+        0,
+        0.35
+      ],
+      "to": [
+        15.2,
+        0.64,
+        15.65
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 90
+        },
+        "west": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 90
+        },
+        "up": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "末端底座 02",
+      "uuid": "a708e748-5343-5606-85ac-3abaf6ac3f19",
+      "type": "cube",
+      "from": [
+        13.8,
+        0.62,
+        7.02
+      ],
+      "to": [
+        15.2,
+        1.1,
+        8.98
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "末端底座 03",
+      "uuid": "566875c7-034e-5dc7-8297-0b9deb2a1f96",
+      "type": "cube",
+      "from": [
+        13.91,
+        0.81,
+        7.41
+      ],
+      "to": [
+        15.09,
+        16,
+        8.59
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "顶部横杆 01",
+      "uuid": "378dad27-0764-5715-bfe2-9d4e865c704a",
+      "type": "cube",
+      "from": [
+        1.5,
+        30.35,
+        7.44
+      ],
+      "to": [
+        14.5,
+        31.47,
+        8.56
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 90
+        },
+        "down": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "name": "起端上支撑 01",
+      "uuid": "c8f3dd0c-ee0b-5744-b156-f58ce391cb5f",
+      "type": "cube",
+      "from": [
+        0.91,
+        16,
+        7.41
+      ],
+      "to": [
+        2.09,
+        31.05,
+        8.59
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "起端上支撑 02",
+      "uuid": "4cb5bc8a-eb2a-5267-9eb3-118e34d6058a",
+      "type": "cube",
+      "from": [
+        0.84,
+        30.23,
+        7.34
+      ],
+      "to": [
+        2.16,
+        31.65,
+        8.66
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "末端上支撑 01",
+      "uuid": "e6bc9c3c-164e-5671-ac3b-87540b28322e",
+      "type": "cube",
+      "from": [
+        13.91,
+        16,
+        7.41
+      ],
+      "to": [
+        15.09,
+        31.05,
+        8.59
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            4,
+            2,
+            12,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "末端上支撑 02",
+      "uuid": "e166b9a0-0d06-5ff0-8111-fa8b37d59504",
+      "type": "cube",
+      "from": [
+        13.84,
+        30.23,
+        7.34
+      ],
+      "to": [
+        15.16,
+        31.65,
+        8.66
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            2,
+            14,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 01",
+      "uuid": "23f9e20a-1009-5660-bff2-a6897fcf44b1",
+      "type": "cube",
+      "from": [
+        3.96,
+        31.47,
+        6.63
+      ],
+      "to": [
+        4.64,
+        31.98,
+        9.37
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 02",
+      "uuid": "91a7a9d7-7258-564b-9515-dc2464a3573a",
+      "type": "cube",
+      "from": [
+        3.96,
+        27.72,
+        6.63
+      ],
+      "to": [
+        4.64,
+        28.23,
+        9.37
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 03",
+      "uuid": "e0e9ec20-6fa9-5267-a0ab-9acda0b6f5bd",
+      "type": "cube",
+      "from": [
+        3.96,
+        28.55,
+        6.08
+      ],
+      "to": [
+        4.64,
+        31.15,
+        6.51
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 04",
+      "uuid": "61989643-fb48-5fe9-9742-60ed506747d2",
+      "type": "cube",
+      "from": [
+        3.96,
+        28.55,
+        9.49
+      ],
+      "to": [
+        4.64,
+        31.15,
+        9.92
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 05",
+      "uuid": "2bc0f115-7ab4-5bf1-912d-6ae6dbcddbb3",
+      "type": "cube",
+      "from": [
+        3.96,
+        31.15,
+        6.29
+      ],
+      "to": [
+        4.64,
+        31.47,
+        6.83
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 06",
+      "uuid": "52e49bcd-9844-598d-9a0c-8408285a038f",
+      "type": "cube",
+      "from": [
+        3.96,
+        31.15,
+        9.17
+      ],
+      "to": [
+        4.64,
+        31.47,
+        9.71
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 07",
+      "uuid": "1e119ba7-c6c8-5905-acdb-33eb050fb82f",
+      "type": "cube",
+      "from": [
+        3.96,
+        28.23,
+        6.29
+      ],
+      "to": [
+        4.64,
+        28.55,
+        6.83
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 08",
+      "uuid": "af66691f-ce84-5c7c-980b-45b31c031b1c",
+      "type": "cube",
+      "from": [
+        3.96,
+        28.23,
+        9.17
+      ],
+      "to": [
+        4.64,
+        28.55,
+        9.71
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 09",
+      "uuid": "60e00263-ceb5-51b0-863b-2589c46ce4ee",
+      "type": "cube",
+      "from": [
+        3.86,
+        27.439999999999998,
+        7.18
+      ],
+      "to": [
+        4.74,
+        27.92,
+        8.82
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 10",
+      "uuid": "8068082a-547d-5856-bc89-4e23ea8db66f",
+      "type": "cube",
+      "from": [
+        4.1,
+        26.77,
+        7.69
+      ],
+      "to": [
+        4.5,
+        27.5,
+        8.31
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 11",
+      "uuid": "457ed1bb-a880-5c68-875f-d217ecfca15f",
+      "type": "cube",
+      "from": [
+        4.01,
+        26.119999999999997,
+        7.8
+      ],
+      "to": [
+        4.59,
+        26.83,
+        8.2
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 12",
+      "uuid": "561a9cc9-d322-5101-b4b0-677ace434283",
+      "type": "cube",
+      "from": [
+        4.1,
+        25.39,
+        7.69
+      ],
+      "to": [
+        4.5,
+        26.189999999999998,
+        8.31
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 13",
+      "uuid": "06f325ee-7231-557a-aed7-5432c9b9dead",
+      "type": "cube",
+      "from": [
+        3.86,
+        25.02,
+        7.18
+      ],
+      "to": [
+        4.74,
+        25.54,
+        8.82
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 14",
+      "uuid": "964eae68-6a55-5a57-8760-2e04e254f6da",
+      "type": "cube",
+      "from": [
+        3.96,
+        24.71,
+        6.825
+      ],
+      "to": [
+        4.64,
+        25.22,
+        9.175
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 15",
+      "uuid": "cb58ecba-fd52-5b64-89de-89f617eb828c",
+      "type": "cube",
+      "from": [
+        3.96,
+        21.5,
+        6.825
+      ],
+      "to": [
+        4.64,
+        22.009999999999998,
+        9.175
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 16",
+      "uuid": "da4b16d8-cfec-50ac-9782-ed61171b21ef",
+      "type": "cube",
+      "from": [
+        3.96,
+        22.33,
+        6.275
+      ],
+      "to": [
+        4.64,
+        24.39,
+        6.705
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 17",
+      "uuid": "48c40724-7d4f-59d1-840f-9b5ca8033e27",
+      "type": "cube",
+      "from": [
+        3.96,
+        22.33,
+        9.295
+      ],
+      "to": [
+        4.64,
+        24.39,
+        9.725
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 18",
+      "uuid": "21d9d54b-54ed-53f2-896a-b81ebdcc1e0f",
+      "type": "cube",
+      "from": [
+        3.96,
+        24.39,
+        6.485
+      ],
+      "to": [
+        4.64,
+        24.71,
+        7.025
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 19",
+      "uuid": "e03403f4-11ab-5f77-8385-ef9244dc8575",
+      "type": "cube",
+      "from": [
+        3.96,
+        24.39,
+        8.975
+      ],
+      "to": [
+        4.64,
+        24.71,
+        9.515
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 20",
+      "uuid": "8c71038e-7702-52e9-8641-4dce70541953",
+      "type": "cube",
+      "from": [
+        3.96,
+        22.009999999999998,
+        6.485
+      ],
+      "to": [
+        4.64,
+        22.33,
+        7.025
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "左侧手铐 21",
+      "uuid": "94b9a387-5d07-5836-870f-505f82fcc9b5",
+      "type": "cube",
+      "from": [
+        3.96,
+        22.009999999999998,
+        8.975
+      ],
+      "to": [
+        4.64,
+        22.33,
+        9.515
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 01",
+      "uuid": "957a528e-b10a-55cb-b2fc-95dd469689dd",
+      "type": "cube",
+      "from": [
+        7.66,
+        31.47,
+        6.63
+      ],
+      "to": [
+        8.34,
+        31.98,
+        9.37
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 02",
+      "uuid": "59ce427e-e0a6-5c82-9363-7a7821d5c2e6",
+      "type": "cube",
+      "from": [
+        7.66,
+        27.72,
+        6.63
+      ],
+      "to": [
+        8.34,
+        28.23,
+        9.37
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 03",
+      "uuid": "7a8201cf-2fe4-5382-bbab-ec8921fa3d53",
+      "type": "cube",
+      "from": [
+        7.66,
+        28.55,
+        6.08
+      ],
+      "to": [
+        8.34,
+        31.15,
+        6.51
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 04",
+      "uuid": "2d9e5d50-b8b9-5d82-83c3-282b29120b47",
+      "type": "cube",
+      "from": [
+        7.66,
+        28.55,
+        9.49
+      ],
+      "to": [
+        8.34,
+        31.15,
+        9.92
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 05",
+      "uuid": "2f52701c-ce43-52a4-9edf-34c31d5807e6",
+      "type": "cube",
+      "from": [
+        7.66,
+        31.15,
+        6.29
+      ],
+      "to": [
+        8.34,
+        31.47,
+        6.83
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 06",
+      "uuid": "ddf944c7-bbdd-5dc3-b7cc-56f13e9ac3f8",
+      "type": "cube",
+      "from": [
+        7.66,
+        31.15,
+        9.17
+      ],
+      "to": [
+        8.34,
+        31.47,
+        9.71
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 07",
+      "uuid": "db2e1f3d-c94d-58c7-bf95-97f43d620de5",
+      "type": "cube",
+      "from": [
+        7.66,
+        28.23,
+        6.29
+      ],
+      "to": [
+        8.34,
+        28.55,
+        6.83
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 08",
+      "uuid": "846133be-506f-5a37-9311-998e2c6ba23b",
+      "type": "cube",
+      "from": [
+        7.66,
+        28.23,
+        9.17
+      ],
+      "to": [
+        8.34,
+        28.55,
+        9.71
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 09",
+      "uuid": "15e6013d-4249-5d45-a332-bb9867583afa",
+      "type": "cube",
+      "from": [
+        7.56,
+        27.439999999999998,
+        7.18
+      ],
+      "to": [
+        8.44,
+        27.92,
+        8.82
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 10",
+      "uuid": "de9ff9f6-1fed-5905-9644-d8d84f99de05",
+      "type": "cube",
+      "from": [
+        7.8,
+        26.77,
+        7.69
+      ],
+      "to": [
+        8.2,
+        27.5,
+        8.31
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 11",
+      "uuid": "48c2e681-3601-5c38-99f7-cfc7e55ad415",
+      "type": "cube",
+      "from": [
+        7.71,
+        26.119999999999997,
+        7.8
+      ],
+      "to": [
+        8.29,
+        26.83,
+        8.2
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 12",
+      "uuid": "f361e5d1-27a3-5b3d-9147-4888c5034d88",
+      "type": "cube",
+      "from": [
+        7.8,
+        25.39,
+        7.69
+      ],
+      "to": [
+        8.2,
+        26.189999999999998,
+        8.31
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 13",
+      "uuid": "5c0d8b9b-b0bc-595a-a234-d0e38aa5c46c",
+      "type": "cube",
+      "from": [
+        7.56,
+        25.02,
+        7.18
+      ],
+      "to": [
+        8.44,
+        25.54,
+        8.82
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 14",
+      "uuid": "42c99e01-0ad9-5186-a5c3-c6d3f55f850d",
+      "type": "cube",
+      "from": [
+        7.66,
+        24.71,
+        6.825
+      ],
+      "to": [
+        8.34,
+        25.22,
+        9.175
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 15",
+      "uuid": "685efc4a-2e92-50f1-acc6-de47468b89dc",
+      "type": "cube",
+      "from": [
+        7.66,
+        21.5,
+        6.825
+      ],
+      "to": [
+        8.34,
+        22.009999999999998,
+        9.175
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 16",
+      "uuid": "4cb0c41a-9f73-5da2-b5d9-648062e8f0a9",
+      "type": "cube",
+      "from": [
+        7.66,
+        22.33,
+        6.275
+      ],
+      "to": [
+        8.34,
+        24.39,
+        6.705
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 17",
+      "uuid": "85ee622d-dcd3-5bb1-863f-76b54b154dee",
+      "type": "cube",
+      "from": [
+        7.66,
+        22.33,
+        9.295
+      ],
+      "to": [
+        8.34,
+        24.39,
+        9.725
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 18",
+      "uuid": "2136ff2b-a31e-5945-8aa9-6ff925f85190",
+      "type": "cube",
+      "from": [
+        7.66,
+        24.39,
+        6.485
+      ],
+      "to": [
+        8.34,
+        24.71,
+        7.025
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 19",
+      "uuid": "759ba085-2c8e-51c3-aa78-5a93fd55a35e",
+      "type": "cube",
+      "from": [
+        7.66,
+        24.39,
+        8.975
+      ],
+      "to": [
+        8.34,
+        24.71,
+        9.515
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 20",
+      "uuid": "79bbdfb3-0efe-5679-a07f-ca7c69ff1316",
+      "type": "cube",
+      "from": [
+        7.66,
+        22.009999999999998,
+        6.485
+      ],
+      "to": [
+        8.34,
+        22.33,
+        7.025
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "中间手铐 21",
+      "uuid": "115f98b9-0ae9-53f7-aae9-736bd81da87d",
+      "type": "cube",
+      "from": [
+        7.66,
+        22.009999999999998,
+        8.975
+      ],
+      "to": [
+        8.34,
+        22.33,
+        9.515
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 01",
+      "uuid": "dda5c050-22a8-5d46-baff-38ff825ef888",
+      "type": "cube",
+      "from": [
+        11.36,
+        31.47,
+        6.63
+      ],
+      "to": [
+        12.04,
+        31.98,
+        9.37
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 02",
+      "uuid": "7f669579-a6b7-5b7d-997f-85bbf94e762c",
+      "type": "cube",
+      "from": [
+        11.36,
+        27.72,
+        6.63
+      ],
+      "to": [
+        12.04,
+        28.23,
+        9.37
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 03",
+      "uuid": "188867ab-8535-525b-83aa-518780c6f399",
+      "type": "cube",
+      "from": [
+        11.36,
+        28.55,
+        6.08
+      ],
+      "to": [
+        12.04,
+        31.15,
+        6.51
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 04",
+      "uuid": "9d6c5569-7d81-5e87-929b-0372d710d42d",
+      "type": "cube",
+      "from": [
+        11.36,
+        28.55,
+        9.49
+      ],
+      "to": [
+        12.04,
+        31.15,
+        9.92
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 05",
+      "uuid": "8ea09905-588d-57b7-b82b-4da0397a57be",
+      "type": "cube",
+      "from": [
+        11.36,
+        31.15,
+        6.29
+      ],
+      "to": [
+        12.04,
+        31.47,
+        6.83
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 06",
+      "uuid": "01f34a96-8c09-50c9-bbf2-7934a6e7f982",
+      "type": "cube",
+      "from": [
+        11.36,
+        31.15,
+        9.17
+      ],
+      "to": [
+        12.04,
+        31.47,
+        9.71
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 07",
+      "uuid": "3f21d519-8237-5e84-a2b0-5fc4852439cc",
+      "type": "cube",
+      "from": [
+        11.36,
+        28.23,
+        6.29
+      ],
+      "to": [
+        12.04,
+        28.55,
+        6.83
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 08",
+      "uuid": "c2c95a6a-27f2-5c81-9ff1-331efb236da2",
+      "type": "cube",
+      "from": [
+        11.36,
+        28.23,
+        9.17
+      ],
+      "to": [
+        12.04,
+        28.55,
+        9.71
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 09",
+      "uuid": "7a41b7be-5ab5-5ee5-8089-a96c7ebf90ea",
+      "type": "cube",
+      "from": [
+        11.26,
+        27.439999999999998,
+        7.18
+      ],
+      "to": [
+        12.14,
+        27.92,
+        8.82
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 10",
+      "uuid": "5d8e5c03-95cf-5c8c-95ac-cf6ef919bd65",
+      "type": "cube",
+      "from": [
+        11.5,
+        26.77,
+        7.69
+      ],
+      "to": [
+        11.9,
+        27.5,
+        8.31
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 11",
+      "uuid": "29caedb5-d0be-59d5-98b0-05b46634071b",
+      "type": "cube",
+      "from": [
+        11.41,
+        26.119999999999997,
+        7.8
+      ],
+      "to": [
+        11.99,
+        26.83,
+        8.2
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 12",
+      "uuid": "4d130b48-0ea7-5926-a32d-0f5c6e02a60e",
+      "type": "cube",
+      "from": [
+        11.5,
+        25.39,
+        7.69
+      ],
+      "to": [
+        11.9,
+        26.189999999999998,
+        8.31
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 13",
+      "uuid": "b2dd2773-2f8a-5a90-9db3-e80a1a6b6744",
+      "type": "cube",
+      "from": [
+        11.26,
+        25.02,
+        7.18
+      ],
+      "to": [
+        12.14,
+        25.54,
+        8.82
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 14",
+      "uuid": "6fb13aea-2b50-52dd-97fc-ae19a396a096",
+      "type": "cube",
+      "from": [
+        11.36,
+        24.71,
+        6.825
+      ],
+      "to": [
+        12.04,
+        25.22,
+        9.175
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 15",
+      "uuid": "9870a1f9-3bd7-5d51-a715-6e8fb6269687",
+      "type": "cube",
+      "from": [
+        11.36,
+        21.5,
+        6.825
+      ],
+      "to": [
+        12.04,
+        22.009999999999998,
+        9.175
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 16",
+      "uuid": "f9fc881f-63be-5978-8dff-7912d93aa939",
+      "type": "cube",
+      "from": [
+        11.36,
+        22.33,
+        6.275
+      ],
+      "to": [
+        12.04,
+        24.39,
+        6.705
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 17",
+      "uuid": "6d7824b3-c580-523e-b8eb-4fff1d1743f0",
+      "type": "cube",
+      "from": [
+        11.36,
+        22.33,
+        9.295
+      ],
+      "to": [
+        12.04,
+        24.39,
+        9.725
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 18",
+      "uuid": "42586a77-b767-577a-9a3e-f019df501b62",
+      "type": "cube",
+      "from": [
+        11.36,
+        24.39,
+        6.485
+      ],
+      "to": [
+        12.04,
+        24.71,
+        7.025
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 19",
+      "uuid": "de24ed50-d143-56de-86ba-5722b5b8a2de",
+      "type": "cube",
+      "from": [
+        11.36,
+        24.39,
+        8.975
+      ],
+      "to": [
+        12.04,
+        24.71,
+        9.515
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 20",
+      "uuid": "31c919e3-19b0-5616-ad76-0026d8295a06",
+      "type": "cube",
+      "from": [
+        11.36,
+        22.009999999999998,
+        6.485
+      ],
+      "to": [
+        12.04,
+        22.33,
+        7.025
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    },
+    {
+      "name": "右侧手铐 21",
+      "uuid": "e30bc170-96b5-5a60-8790-cac5bd59b15e",
+      "type": "cube",
+      "from": [
+        11.36,
+        22.009999999999998,
+        8.975
+      ],
+      "to": [
+        12.04,
+        22.33,
+        9.515
+      ],
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "export": true,
+      "visibility": true,
+      "faces": {
+        "north": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            1,
+            30,
+            14
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "起端底座",
+      "uuid": "ed65afa1-b2b3-5a77-a185-51d94ebbaf83",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "d136d3b3-f8a0-5c13-a385-5a891776b657",
+        "08ad81fb-8eec-53e4-98fd-a14c8dbd1aed",
+        "d8984f23-d9e2-5c29-b18e-90557e1d9304"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": false,
+      "locked": false,
+      "autouv": 0
+    },
+    {
+      "name": "末端底座",
+      "uuid": "4863ae2d-7f9d-5430-80d1-fb478554bae2",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "cbf99b93-cab5-5552-aa86-9faf74e2447e",
+        "a708e748-5343-5606-85ac-3abaf6ac3f19",
+        "566875c7-034e-5dc7-8297-0b9deb2a1f96"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": false,
+      "locked": false,
+      "autouv": 0
+    },
+    {
+      "name": "顶部横杆",
+      "uuid": "b2e18e23-5ef8-5e3c-bb2d-c24b2eebcfbd",
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "378dad27-0764-5715-bfe2-9d4e865c704a"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": false,
+      "locked": false,
+      "autouv": 0
+    },
+    {
+      "name": "起端上支撑",
+      "uuid": "8b0beb69-9f95-58f8-a6be-00a8944fe441",
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "c8f3dd0c-ee0b-5744-b156-f58ce391cb5f",
+        "4cb5bc8a-eb2a-5267-9eb3-118e34d6058a"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": false,
+      "locked": false,
+      "autouv": 0
+    },
+    {
+      "name": "末端上支撑",
+      "uuid": "60dc6e18-9b87-5535-8e1a-481606979dae",
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "e6bc9c3c-164e-5671-ac3b-87540b28322e",
+        "e166b9a0-0d06-5ff0-8111-fa8b37d59504"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": false,
+      "locked": false,
+      "autouv": 0
+    },
+    {
+      "name": "左侧手铐",
+      "uuid": "6f135393-a0cc-5bfb-b613-ddc0f2eb211a",
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "23f9e20a-1009-5660-bff2-a6897fcf44b1",
+        "91a7a9d7-7258-564b-9515-dc2464a3573a",
+        "e0e9ec20-6fa9-5267-a0ab-9acda0b6f5bd",
+        "61989643-fb48-5fe9-9742-60ed506747d2",
+        "2bc0f115-7ab4-5bf1-912d-6ae6dbcddbb3",
+        "52e49bcd-9844-598d-9a0c-8408285a038f",
+        "1e119ba7-c6c8-5905-acdb-33eb050fb82f",
+        "af66691f-ce84-5c7c-980b-45b31c031b1c",
+        "60e00263-ceb5-51b0-863b-2589c46ce4ee",
+        "8068082a-547d-5856-bc89-4e23ea8db66f",
+        "457ed1bb-a880-5c68-875f-d217ecfca15f",
+        "561a9cc9-d322-5101-b4b0-677ace434283",
+        "06f325ee-7231-557a-aed7-5432c9b9dead",
+        "964eae68-6a55-5a57-8760-2e04e254f6da",
+        "cb58ecba-fd52-5b64-89de-89f617eb828c",
+        "da4b16d8-cfec-50ac-9782-ed61171b21ef",
+        "48c40724-7d4f-59d1-840f-9b5ca8033e27",
+        "21d9d54b-54ed-53f2-896a-b81ebdcc1e0f",
+        "e03403f4-11ab-5f77-8385-ef9244dc8575",
+        "8c71038e-7702-52e9-8641-4dce70541953",
+        "94b9a387-5d07-5836-870f-505f82fcc9b5"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": false,
+      "locked": false,
+      "autouv": 0
+    },
+    {
+      "name": "中间手铐",
+      "uuid": "fe2fa740-749b-5a84-b454-51aa9b580737",
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "957a528e-b10a-55cb-b2fc-95dd469689dd",
+        "59ce427e-e0a6-5c82-9363-7a7821d5c2e6",
+        "7a8201cf-2fe4-5382-bbab-ec8921fa3d53",
+        "2d9e5d50-b8b9-5d82-83c3-282b29120b47",
+        "2f52701c-ce43-52a4-9edf-34c31d5807e6",
+        "ddf944c7-bbdd-5dc3-b7cc-56f13e9ac3f8",
+        "db2e1f3d-c94d-58c7-bf95-97f43d620de5",
+        "846133be-506f-5a37-9311-998e2c6ba23b",
+        "15e6013d-4249-5d45-a332-bb9867583afa",
+        "de9ff9f6-1fed-5905-9644-d8d84f99de05",
+        "48c2e681-3601-5c38-99f7-cfc7e55ad415",
+        "f361e5d1-27a3-5b3d-9147-4888c5034d88",
+        "5c0d8b9b-b0bc-595a-a234-d0e38aa5c46c",
+        "42c99e01-0ad9-5186-a5c3-c6d3f55f850d",
+        "685efc4a-2e92-50f1-acc6-de47468b89dc",
+        "4cb0c41a-9f73-5da2-b5d9-648062e8f0a9",
+        "85ee622d-dcd3-5bb1-863f-76b54b154dee",
+        "2136ff2b-a31e-5945-8aa9-6ff925f85190",
+        "759ba085-2c8e-51c3-aa78-5a93fd55a35e",
+        "79bbdfb3-0efe-5679-a07f-ca7c69ff1316",
+        "115f98b9-0ae9-53f7-aae9-736bd81da87d"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": false,
+      "locked": false,
+      "autouv": 0
+    },
+    {
+      "name": "右侧手铐",
+      "uuid": "ea20a64c-8acd-5f7b-8136-bcb5610e868b",
+      "origin": [
+        8,
+        16,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "dda5c050-22a8-5d46-baff-38ff825ef888",
+        "7f669579-a6b7-5b7d-997f-85bbf94e762c",
+        "188867ab-8535-525b-83aa-518780c6f399",
+        "9d6c5569-7d81-5e87-929b-0372d710d42d",
+        "8ea09905-588d-57b7-b82b-4da0397a57be",
+        "01f34a96-8c09-50c9-bbf2-7934a6e7f982",
+        "3f21d519-8237-5e84-a2b0-5fc4852439cc",
+        "c2c95a6a-27f2-5c81-9ff1-331efb236da2",
+        "7a41b7be-5ab5-5ee5-8089-a96c7ebf90ea",
+        "5d8e5c03-95cf-5c8c-95ac-cf6ef919bd65",
+        "29caedb5-d0be-59d5-98b0-05b46634071b",
+        "4d130b48-0ea7-5926-a32d-0f5c6e02a60e",
+        "b2dd2773-2f8a-5a90-9db3-e80a1a6b6744",
+        "6fb13aea-2b50-52dd-97fc-ae19a396a096",
+        "9870a1f9-3bd7-5d51-a715-6e8fb6269687",
+        "f9fc881f-63be-5978-8dff-7912d93aa939",
+        "6d7824b3-c580-523e-b8eb-4fff1d1743f0",
+        "42586a77-b767-577a-9a3e-f019df501b62",
+        "de24ed50-d143-56de-86ba-5722b5b8a2de",
+        "31c919e3-19b0-5616-ad76-0026d8295a06",
+        "e30bc170-96b5-5a60-8790-cac5bd59b15e"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": false,
+      "locked": false,
+      "autouv": 0
+    }
+  ],
+  "textures": [
+    {
+      "name": "clothes_rack_atlas.png",
+      "id": "0",
+      "uuid": "2475091f-1177-5ecf-8552-49de435e15b4",
+      "width": 32,
+      "height": 16,
+      "uv_width": 32,
+      "uv_height": 16,
+      "internal": true,
+      "particle": true,
+      "visible": true,
+      "saved": true,
+      "render_mode": "default",
+      "mode": "bitmap",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAQCAYAAAB3AH1ZAAAE9ElEQVR42j1V+VcaZxSdv7uacxoDogiyL7IN2zAsw74LAmKMUaNN2to08aRZbdK/4vbdR5If3hkYvsN7d3n3Mx6+fMHnz5/xz7t3+P3VK7y4vtZar9dYLhaYzWY4nk4x6PfRbDqo1WqwymWYuRxisRg80TLy9QnSlSG8sQqOSnJuvEa80IUvWcV+zEIo46DcnutZZ7jGcH6h7zyREoyHhwf89+0bPn78iNubG1xcXODZs2c4O1v/bDwejTAY9KV5Ffm8iVwuq5VKpWB3FqgPVkiW+9K0g8eHOeSqY7hCeeRqI9T6SyRlKA4TyjpIWQOkpdyhAsLZJoyvX//F+/fvcf/2LV6/fo2ry0ucCXrW+vRUmRjJAPV6XQdoNBool0pIJhIIBoOKPmq24Y1bCKQbqPXYsIesPURrfKaNvfEK9pSJujITy3eQKPaQEdaM+/t7fPjwAZ8+fcLfHODqEsvlEpPJBOPxaPOUAXq9Lmzb/ok+n8/j6CiJoFAZMVtCdUUQNhVlIF1HqTnT39i8KkPxc7Y60u/8rdCYYidgwqD+b9+8wauXL/Fc6Cfik5MTLBZS8qQEjqC2KxVYVhkVy0LeNBGPx3B46Fc01J+Ijk+v0Z2e60D+ZA0pkYV0h3NNHEhjMtUYniIvzfmZQxl3d3/ijQxwd3eH66sr0f5MzTeZjAV1D32pTruNpiNGKpdgmjlBfoRIOIyDgwNUuwtp3kXROdYhvHFbh4rkWsiIDHzP70TsP6pK1cUfBT1XqE83EvwlzW9vb8R85zoAtZ9ON9SPhkMdoNGoKwsFoT6ZFOoDARnAq0Zyh4uYrq6UYvogIoh9iap6od5f6SCuYF6a13RIDhPKNGHJZhhXgvpCXP/D/aerlWg/1sbdTkfMV1PjKfXUXZpHoxE1oN/v14bV7lL/mFRT11xtjPPrP9T9dD1XMZpvizRtHYqy0C+6BTc3L8B6+vQpZsfHmIrp6PofDLRbLVQEOXVncxb1DwYD2PN4YNYmgnyMXdlpeiFJd9sjpZuG5Dvq/as/q7SnKwM9HxVZyIKxEscT9UpquWTwHKvu7XZLKS8ViyiViigWCqp/IhFX+r1eLzyeXQ0TX9IW9C0E0442ZQ6Q5sNUXd8TPfVenP+mq0fW3JITXFljPp8paiLe1FTpp+mqsnak3pIqFgtIS/CQfr/fh/29Pey63cLAWFHZYkbuPE3JnWcToufKxQvtDWqzrRtSbs2VKXrHYNTS9Scnc937znfdiZ7Bw6cp9LN5XKI3Egnr+vl9PmXgMFWDN2Frw8H8uTbdlT8OfzfieHGpMh3IGb6nNByEpmRyGqvVUrXvdNpotZpoNZtwnAbqzHzZe7o+nU5L7kcRjURU+wOhf2fnMba3tzTZUlZPg4gm431gSjoGUg30ZxcbRuQOCGYaak6f5AMNmBWfaA7QcL1uV4t5z0FIOy8bFrXPyABsfiiu39/fh2dXtBcDulwu3Xe63BJaaT46m0NNJZSIkMhj4oG0NYQzONUtoCybrWnBYNLR6URNzUm5bVdUdzo/mUwI7RGlPhwK6e7v7Oxga2tL6he9VPjne1FLI5jNo6Izn5SF0UvkZKQhlxYlolc4KIczuOOMWue76XjbUW/edMz6TCatzqfmbjGdy/UEbkHOIR492lZXM2AKjrhenjQZi3oTLVOQ2UDKmYA87wqamp7clv8BxvTrk7qX8NsAAAAASUVORK5CYII="
+    }
+  ],
+  "animations": []
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "pocket_inspect:block/laptop"
+    },
+    "facing=east": {
+      "model": "pocket_inspect:block/laptop",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "pocket_inspect:block/laptop",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "pocket_inspect:block/laptop",
+      "y": 270
+    }
+  }
+}

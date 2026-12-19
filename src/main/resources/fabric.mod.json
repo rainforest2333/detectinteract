@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "linteract",
+  "version": "${version}",
+  "name": "DetectInteract",
+  "description": "interact for L",
+  "icon": "assets/pocket_inspect/icon.png",
+  "authors": [
+    "rainforest1213"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "cn.blockforge.generated.pocketinspect.DimdMod"
+    ],
+    "client": [
+      "cn.blockforge.generated.pocketinspect.client.DimdClient"
+    ]
+  },
+  "mixins": [
+    { "config": "pocket_inspect.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
