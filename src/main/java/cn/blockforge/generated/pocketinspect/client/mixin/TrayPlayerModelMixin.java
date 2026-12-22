@@ -11,6 +11,7 @@ import net.minecraft.client.render.entity.model.BipedEntityModel;
 import net.minecraft.client.render.entity.model.PlayerEntityModel;
 import net.minecraft.entity.LivingEntity;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
@@ -27,13 +28,24 @@ public abstract class TrayPlayerModelMixin<T extends LivingEntity> extends Biped
             CallbackInfoReturnable<ModelData> cir) {
         ModelPartData root = cir.getReturnValue().getRoot();
         int width = thin ? 3 : 4;
-        addBentArm(root.getChild("right_arm"), 1 - width, width, 40, 16, dilation);
-        addBentArm(root.getChild("left_arm"), -1, width, 32, 48, dilation);
-        addBentArm(root.getChild("right_sleeve"), 1 - width, width, 40, 32, dilation.add(0.25f));
-        addBentArm(root.getChild("left_sleeve"), -1, width, 48, 48, dilation.add(0.25f));
+        pocketInspect$addBentArm(root.getChild("right_arm"), 1 - width, width, 40, 16, dilation);
+        pocketInspect$addBentArm(root.getChild("left_arm"), -1, width, 32, 48, dilation);
+        pocketInspect$addBentArm(root.getChild("right_sleeve"), 1 - width, width, 40, 32, dilation.add(0.25f));
+        pocketInspect$addBentArm(root.getChild("left_sleeve"), -1, width, 48, 48, dilation.add(0.25f));
     }
 
-    private static void addBentArm(ModelPartData arm, int x, int width, int u, int v, Dilation dilation) {
+    @Inject(method = "<init>", at = @At("RETURN"))
+    private void pocketInspect$hideBentArmsByDefault(ModelPart root, boolean thin, CallbackInfo ci) {
+        // 人物摆件直接渲染模型，不调用 setAngles，弯曲手臂必须在构造时就隐藏。
+        PlayerEntityModel<?> model = (PlayerEntityModel<?>) (Object) this;
+        pocketInspect$setBentVisible(rightArm, false);
+        pocketInspect$setBentVisible(leftArm, false);
+        pocketInspect$setBentVisible(model.rightSleeve, false);
+        pocketInspect$setBentVisible(model.leftSleeve, false);
+    }
+
+    @Unique
+    private static void pocketInspect$addBentArm(ModelPartData arm, int x, int width, int u, int v, Dilation dilation) {
         ModelPartData upper = arm.addChild("pocket_inspect_bent", ModelPartBuilder.create()
             .uv(u, v).cuboid(x, -2, -2, width, 8, 4, dilation), ModelTransform.NONE);
         upper.addChild("forearm", ModelPartBuilder.create()
@@ -46,16 +58,25 @@ public abstract class TrayPlayerModelMixin<T extends LivingEntity> extends Biped
             float headYaw, float headPitch, CallbackInfo ci) {
         PlayerEntityModel<?> model = (PlayerEntityModel<?>) (Object) this;
         boolean carrying = ServingTray.isCarrying(entity);
-        setBent(rightArm, carrying, -5, entity.isInSneakingPose());
-        setBent(leftArm, carrying, 5, entity.isInSneakingPose());
-        setBent(model.rightSleeve, carrying, -5, entity.isInSneakingPose());
-        setBent(model.leftSleeve, carrying, 5, entity.isInSneakingPose());
+        boolean sneak = entity.isInSneakingPose();
+        pocketInspect$setBent(rightArm, carrying, -5, sneak);
+        pocketInspect$setBent(leftArm, carrying, 5, sneak);
+        pocketInspect$setBent(model.rightSleeve, carrying, -5, sneak);
+        pocketInspect$setBent(model.leftSleeve, carrying, 5, sneak);
     }
 
-    private static void setBent(ModelPart arm, boolean carrying, int x, boolean sneak) {
+    @Unique
+    private static void pocketInspect$setBentVisible(ModelPart arm, boolean visible) {
+        if (arm.hasChild("pocket_inspect_bent")) {
+            arm.getChild("pocket_inspect_bent").visible = visible;
+        }
+    }
+
+    @Unique
+    private static void pocketInspect$setBent(ModelPart arm, boolean carrying, int x, boolean sneak) {
         if (!arm.hasChild("pocket_inspect_bent")) return;
         arm.hidden = carrying;
-        arm.getChild("pocket_inspect_bent").visible = carrying;
+        pocketInspect$setBentVisible(arm, carrying);
         if (carrying) {
             arm.setPivot(x, (sneak ? 3.2f : 0) + arm.getDefaultTransform().pivotY, 0);
             arm.setAngles(-0.23f, 0, 0);
